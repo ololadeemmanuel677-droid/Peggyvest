@@ -1,0 +1,319 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.first {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav {
+    background-color: #0d1422;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0%;
+}
+
+.nav-logo {
+    font-size: 20px;
+    color: lightgrey;
+}
+
+.nav-logo:hover {
+    color: white;
+}
+
+.nav-links>a,
+.nav-cta>a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 10px;
+}
+
+.nav-cta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-cta>a {
+    font-weight: 600;
+}
+
+.nav-cta>button {
+    padding: 10px 40px;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+}
+
+header {
+    height: 100vh;
+    background-image:
+        /* linear-gradient(to bottom, transparent, #0d1422),  */
+        url('./multimedia/KeyArt_Oceania_3840x2160\ \(2\).jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head-content>button {
+    padding: 20px 60px;
+    font-size: 17.5015px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: 3px solid white;
+    background-color: transparent;
+    color: white;
+    border-radius: 4px;
+    height: 70px;
+    width: 35vh;
+}
+
+.head-content>button:hover {
+    background-color: white;
+    color: #0d1422;
+}
+
+.head-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.head-content>img {
+    width: 90vh;
+}
+
+.sec1 {
+    margin-top: 20px;
+    background-color: #0d1422;
+    padding: 60px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sec1-head {
+    text-transform: uppercase;
+    font-size: 1.5em;
+    color: white;
+    text-align: center;
+}
+
+.sec1-head>span {
+    font-size: 2em;
+}
+
+.sec1>div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.vid-group {
+    display: flex;
+    color: white;
+    flex-direction: column;
+    position: relative;
+}
+
+.vid-group>video {
+    width: 250px;
+    height: 350px;
+    border-radius: 16px;
+}
+
+.vid-group>h1,
+.vid-group>p {
+    width: 230px;
+    text-align: start;
+    font-size: 15.1687px;
+}
+
+.vid-title {
+    position: absolute;
+    bottom: 40%;
+    font-weight: 600;
+    text-align: center !important;
+    font-size: 18.9608px;
+    text-align: center;
+}
+
+
+/* .list{
+    padding: 0px 60px;
+} */
+.list>h2 {
+    font-weight: 600;
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.list>p,
+li {
+    font-weight: 400;
+}
+.img{
+ height: 400px;
+ width: 600px;
+ justify-content: right;
+ /* display: flex; */
+ /* justify-content: center; */
+ /* align-items: center; */
+}
+.list{
+    margin: 50px 30px ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+}
+.btn1 {
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    padding: 20px 40px;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 6px;
+    height: 70px;
+    width: 35vh;
+    left: 3%;
+    position: relative;
+    bottom: 50%;
+}
+
+.sec2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 20px;
+    background-color: #0d1422;
+    padding: 40px 50px;
+
+}
+
+.sec2-head {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 20px;
+}
+
+.sec2-head>img,
+.sec2-content>img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.sec2-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+.sec3{
+    height: 50vh;
+    background-image: url(https://cdn.sega.co.uk/humankind-game/public/styles/1920/public/content/media/bg/image/quote_bg.jpg?VersionId=2IzWfl__bb0aWLepYifmyjgGnCUwRwRf&itok=h780UZuj);
+    /* background-image: url(https://cdn.sega.co.uk/humankind-game/public/content/media/video/file/Moon%20landing.mp4?VersionId=m_Q6_lnPwH1kegZ5f0VbFfLtumy.I7dh); */
+    background-position: center;
+    /* background-repeat: no-repeat; */
+}
+
+.sec3>div{
+    color: white;
+    text-transform: uppercase;
+}
+
+.show1{
+ animation-name: show1;
+ animation-timing-function: ease-in-out;
+ animation-duration: 7s;
+ opacity: 0;
+ text-align: center;
+ 
+
+}
+@keyframes show1 {
+    25%{
+        opacity: 1;
+    }
+        50%{
+        opacity: 0;
+    }
+        75%{
+        opacity: 0;
+    }
+}
+.show2{
+ animation-name: show2;
+ animation-timing-function: ease-in-out;
+ animation-duration: 7s;
+ opacity: 0;
+ text-align: center;
+ 
+
+}
+@keyframes show2 {
+    25%{
+        opacity: 0;
+    }
+        50%{
+        opacity: 1;
+    }
+        75%{
+        opacity: 0;
+    }
+}
+.show3{
+ animation-name: show1;
+ animation-timing-function: ease-in-out;
+ animation-duration: 7s;
+ opacity: 0;
+ text-align: center;
+ 
+
+}
+
+@media screen and (max-width:425px) {
+    .sec2-head{
+        grid-template-columns: 1fr;
+    }
+    .sec2-content{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sec2{
+        padding: 40px 24px;
+    }
+    
+}
+@keyframes show3 {
+    25%{
+        opacity: 0;
+    }
+        50%{
+        opacity: 0;
+    }
+        75%{
+        opacity: 1;
+    }
+}
